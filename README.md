@@ -105,7 +105,7 @@ Skipped rows are logged in `_SKIPPED.csv` with the reason.
 3. Add staff children list:
 
 ```python
-staff_list = ["Last, First", "Baker Wiese, Josephine", ...]
+staff_list = ["Last, First", "Student, Test", ...]
 
 summary_df, bookbill_df, stats, skipped_df = process_attendance_file(
     filepath, school_year, item_date,
